@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visualisasi Data Amazon</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Dasbor Analisis Data Amazon</h1>
+        <p>Proyek ini menganalisis data dari file CSV Amazon untuk menemukan insight.</p>
+    </header>
+
+    <main class="container">
+
+        <div class="filter-container">
+            <label for="filterKategori">Filter berdasarkan Kategori:</label>
+            <select id="filterKategori">
+                <option value="semua">Tampilkan Semua Kategori</option>
+                </select>
+        </div>
+
+        <div class="chart-grid">
+            
+            <div class="chart-box">
+                <h2>Analisis Rata-rata Rating per Kategori</h2>
+                <canvas id="chartBatang"></canvas>
+                <p class="penjelasan">
+                    Grafik batang ini membandingkan rata-rata rating untuk setiap kategori produk.
+                    Ini membantu mengidentifikasi kategori mana yang paling disukai pelanggan.
+                </p>
+            </div>
+
+            <div class="chart-box">
+                <h2>Distribusi Produk per Kategori</h2>
+                <div class="chart-wrapper-donat">
+                    <canvas id="chartDonat"></canvas>
+                </div>
+                <p class="penjelasan">
+                    Grafik donat ini menunjukkan proporsi atau jumlah produk
+                    yang termasuk dalam setiap kategori utama yang ada di dataset.
+                </p>
+            </div>
+
+            <div class="chart-box">
+                <h2>Hubungan Antara Harga dan Rating</h2>
+                <canvas id="chartSebar"></canvas>
+                <p class="penjelasan">
+                    Diagram sebar ini memetakan hubungan antara harga (sumbu X) dan rating (sumbu Y) produk.
+                    Setiap titik mewakili satu produk.
+                </p>
+            </div>
+
+        </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.3.0/papaparse.min.js"></script>
+    
+    <script src="script.js"></script>
+</body>
+</html>
